@@ -169,10 +169,12 @@ La interfaz puede personalizarse para cada servidor mediante:
 
 Diseñado y desarrollado por **EM4NU3L69dll**.
 
-Todos los derechos reservados. No se autoriza la copia, redistribución, reventa o reproducción del proyecto ni de sus recursos visuales sin permiso expreso.
+Todos los derechos reservados. No se autoriza la copia, redistribución, reventa o reproducción del proyecto ni de sus recursos visuales sin permiso válido de Emanuel Nazareno Duarte o del propietario legítimo de Colorado Roleplay, salvo las licencias y excepciones aplicables.
 
 </div>
 
-## Autoría y derechos
+## Autoría y autorización
 
-Desarrollo propio de **Emanuel Nazareno Duarte (EM4NU3L69dll)**. Todos los derechos reservados. [Alcance y condiciones](AUTORIA.md).
+Creado por **Emanuel Nazareno Duarte (EM4NU3L69dll)** en lo relativo a sus implementaciones y aportaciones originales. **Colorado Roleplay y su propietario legítimo** cuentan con autorización amplia para usar, modificar, explotar y autorizar copias del material propio, sin ceder la autoría.
+
+El autor puede solicitar la retirada de copias que infrinjan sus derechos. Se respetan los permisos concedidos por Emanuel o Colorado Roleplay, las licencias previas y los derechos de terceros. [Condiciones completas](AUTORIZACION-COLORADO.md) · [Autoría y alcance](AUTORIA.md).

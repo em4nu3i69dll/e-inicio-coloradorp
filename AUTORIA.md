@@ -7,3 +7,9 @@ Todos los derechos reservados sobre el material original de su autoría. El acce
 Los componentes, marcas, imágenes, tipografías y aportaciones de terceros pertenecen a sus respectivos titulares y conservan sus licencias y créditos. La atribución anterior se limita al material propio y no declara propiedad sobre contenido ajeno.
 
 También se respetan las autorizaciones previas, los contratos y las licencias de compra válidas, las excepciones legales y los permisos de visualización y fork de GitHub. Una modificación de estos avisos no retira derechos concedidos previamente.
+
+## Creación, uso por Colorado Roleplay y copias
+
+**Emanuel Nazareno Duarte (EM4NU3L69dll)** es el creador de sus implementaciones y aportaciones originales. El propietario legítimo de **Colorado Roleplay** cuenta con la autorización amplia de uso, modificación, explotación y autorización de copias que se establece en [AUTORIZACION-COLORADO.md](AUTORIZACION-COLORADO.md).
+
+El autor conserva la facultad de solicitar por las vías correspondientes la retirada de copias que vulneren los derechos que le pertenezcan. Se respetan las copias autorizadas por Emanuel o por Colorado Roleplay, las licencias previas y las excepciones legales. La autorización particular a Colorado Roleplay constituye una excepción expresa a los avisos generales de derechos reservados de este repositorio.
