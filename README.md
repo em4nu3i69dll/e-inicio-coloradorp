@@ -172,3 +172,7 @@ Diseñado y desarrollado por **EM4NU3L69dll**.
 Todos los derechos reservados. No se autoriza la copia, redistribución, reventa o reproducción del proyecto ni de sus recursos visuales sin permiso expreso.
 
 </div>
+
+## Autoría y derechos
+
+Desarrollo propio de **Emanuel Nazareno Duarte (EM4NU3L69dll)**. Todos los derechos reservados. [Alcance y condiciones](AUTORIA.md).
