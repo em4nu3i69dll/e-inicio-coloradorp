@@ -163,18 +163,20 @@ La interfaz puede personalizarse para cada servidor mediante:
 
 `e-inicio` es un proyecto propietario. Este repositorio funciona exclusivamente como **expositor visual** y no contiene archivos ejecutables, configuraciones, SQL ni código fuente.
 
-## Autor
+## Diseño y creación original
 
 <div align="center">
 
-Diseñado y desarrollado por **EM4NU3L69dll**.
+Diseño y creación original por **Emanuel Nazareno Duarte (EM4NU3L69dll)**.
 
-Todos los derechos reservados. No se autoriza la copia, redistribución, reventa o reproducción del proyecto ni de sus recursos visuales sin permiso válido de Emanuel Nazareno Duarte o del propietario legítimo de Colorado Roleplay, salvo las licencias y excepciones aplicables.
+Todos los derechos reservados. No se autoriza la copia, redistribución, reventa o reproducción del proyecto ni de sus recursos visuales sin permiso válido de zpawn619 o de su representante autorizado, salvo las licencias y excepciones aplicables.
 
 </div>
 
-## Autoría y autorización
+## Titularidad y diseño
 
-Creado por **Emanuel Nazareno Duarte (EM4NU3L69dll)** en lo relativo a sus implementaciones y aportaciones originales. **Colorado Roleplay y su propietario legítimo** cuentan con autorización amplia para usar, modificar, explotar y autorizar copias del material propio, sin ceder la autoría.
+**Dueño actual del material propio cedido** — [zpawn619](https://github.com/zpawn619).
 
-El autor puede solicitar la retirada de copias que infrinjan sus derechos. Se respetan los permisos concedidos por Emanuel o Colorado Roleplay, las licencias previas y los derechos de terceros. [Condiciones completas](AUTORIZACION-COLORADO.md) · [Autoría y alcance](AUTORIA.md).
+**Diseño y creación original** — Emanuel Nazareno Duarte (EM4NU3L69dll).
+
+zpawn619 tiene la decisión sobre el uso, modificación, distribución, venta y licencias de lo cedido. Emanuel conserva el crédito y no se reserva su control patrimonial. Se respetan las licencias previas y los derechos de terceros. [Declaración de titularidad](TITULARIDAD.md).
